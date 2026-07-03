@@ -8,3 +8,6 @@ class InventoryTracker:
     def removeItem(self, item_name, quantity):
         if item_name in self.inventory:
             self.inventory[item_name] = max(0, self.inventory[item_name] - quantity)
+            
+    def checkStockLevel(self, item_name):
+        return self.inventory.get(item_name, 0)
